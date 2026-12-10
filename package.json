@@ -1,7 +1,6 @@
 {
   "name": "dsh-touge",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "description": "头歌（EduCoder）进度面板：侧边栏入口，课堂实训与编程作业的进度、题目和代码，一键完成与每日检测。",
   "main": "index.js",
@@ -57,5 +56,12 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check lib/api.js && node --check lib/view.js && node --check client/client.js"
   }
 }

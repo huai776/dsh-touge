@@ -31,6 +31,9 @@ First public release.
 
 ### Notes
 
+- Published as the npm package `dsh-touge` (`dsh plugin add dsh-touge`), and
+  installable straight from source with
+  `dsh plugin add github:huai776/dsh-touge`.
 - Nine same-origin routes under `/dsh-touge/*`; the browser never talks to
   educoder.net directly.
 - The session cache is shared with the `educoder-lab` CLI and `dsh-educoder`
