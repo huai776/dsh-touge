@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "EduCoder progress",
+    "description": "Adds an EduCoder progress entry to the sidebar (and the same page under Settings): lab homeworks with per-challenge completion and code, plus a programming-assignments tab with statements and code. A Finish them button lists what is unfinished and hands that list to a new session, which solves both kinds; the daily check time reuses your existing EduCoder schedule task and only reports, never submits. The only direct platform write is Read my code, which opens your own workspace once.",
+    "detail": "docs/DETAIL.md"
+  }
+}

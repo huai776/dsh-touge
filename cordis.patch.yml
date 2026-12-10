@@ -1,0 +1,26 @@
+# dsh-touge — bundle patch.
+#
+# One Host row: the plugin opens seven same-origin routes under /dsh-touge/*
+# on the local web server, and the Client half renders the sidebar panel.
+#
+# No credentials are stored here. Sign in once from the panel's top row; the
+# session cookie is written to ~/.educoder/session.json (0600) and reused,
+# which is the same cache the `educoder-lab` CLI and `dsh-educoder` read.
+- insert:
+    - id: touge
+      name: 'dsh-touge'
+      config:
+        # Optional default account, used only to prefill the phone field
+        # (masked in the UI). Leave empty to type it in the panel.
+        login: ''
+        # Never put a password in this file; sign in from the panel instead.
+        password: ''
+        # Empty = ~/.educoder/session.json (shared with the educoder-lab CLI)
+        sessionFile: ''
+        requestTimeoutSec: 30
+        # Panel cache lifetime in seconds; the Refresh button bypasses it
+        cacheTtlSec: 120
+        # Optional explicit id window for the programming-assignment scan.
+        # 0 means "derive from the course's homework ids" (min-500 .. max+400).
+        hackScanFrom: 0
+        hackScanTo: 0

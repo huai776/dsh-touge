@@ -1,0 +1,60 @@
+{
+  "name": "dsh-touge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "头歌（EduCoder）进度面板：侧边栏入口，课堂实训与编程作业的进度、题目和代码，一键完成与每日检测。",
+  "main": "index.js",
+  "author": "sunzhenhua",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunzhenhua/dsh-touge.git"
+  },
+  "homepage": "https://github.com/sunzhenhua/dsh-touge#readme",
+  "bugs": {
+    "url": "https://github.com/sunzhenhua/dsh-touge/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "educoder",
+    "touge",
+    "头歌",
+    "progress"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

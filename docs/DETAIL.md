@@ -1,0 +1,1 @@
+![The EduCoder progress page: homework completion bars on the left, a challenge's statement and code on the right](preview.svg)
